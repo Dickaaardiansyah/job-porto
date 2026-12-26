@@ -895,3 +895,14 @@ footer {
         transition: none;
     }
 }
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.project-links .view-project-btn {
+    margin: 0;
+}
